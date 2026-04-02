@@ -1,0 +1,31 @@
+{
+  "name": "@itry/brand-assets",
+  "version": "1.0.0",
+  "description": "Official brand assets for iTRY — tokenized fund platform and Turkish Lira stablecoin",
+  "main": "colors/index.js",
+  "types": "colors/index.ts",
+  "files": [
+    "colors",
+    "logos",
+    "fonts",
+    "guidelines.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "itry",
+    "brand",
+    "design-system",
+    "defi",
+    "stablecoin",
+    "turkish-lira"
+  ],
+  "author": "iTRY",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itry/brand-assets.git"
+  }
+}
